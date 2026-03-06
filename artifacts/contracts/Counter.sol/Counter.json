@@ -1,0 +1,129 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "Counter",
+  "sourceName": "Counter.sol",
+  "abi": [
+    {
+      "inputs": [],
+      "stateMutability": "nonpayable",
+      "type": "constructor"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "caller",
+          "type": "address"
+        }
+      ],
+      "name": "NotOwner",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ZeroAddress",
+      "type": "error"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "by",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "newCount",
+          "type": "uint256"
+        }
+      ],
+      "name": "Incremented",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "prev",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "next",
+          "type": "address"
+        }
+      ],
+      "name": "OwnershipTransferred",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "count",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "increment",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "incrementBy",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "newOwner",
+          "type": "address"
+        }
+      ],
+      "name": "transferOwnership",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b505f80546001600160a01b031916331790556102d58061002d5f395ff3fe608060405234801561000f575f5ffd5b5060043610610055575f3560e01c806303df179c1461005957806306661abd1461006e5780638da5cb5b1461008a578063d09de08a146100b4578063f2fde38b146100bc575b5f5ffd5b61006c61006736600461025b565b6100cf565b005b61007760015481565b6040519081526020015b60405180910390f35b5f5461009c906001600160a01b031681565b6040516001600160a01b039091168152602001610081565b61006c610142565b61006c6100ca366004610272565b6101af565b5f546001600160a01b031633146101005760405163245aecd360e01b81523360048201526024015b60405180910390fd5b6001805482019081905560405190815233907f38ac789ed44572701765277c4d0970f2db1c1a571ed39e84358095ae4eaa54209060200160405180910390a250565b5f546001600160a01b0316331461016e5760405163245aecd360e01b81523360048201526024016100f7565b6001805481019081905560405190815233907f38ac789ed44572701765277c4d0970f2db1c1a571ed39e84358095ae4eaa54209060200160405180910390a2565b5f546001600160a01b031633146101db5760405163245aecd360e01b81523360048201526024016100f7565b6001600160a01b0381166102025760405163d92e233d60e01b815260040160405180910390fd5b5f80546040516001600160a01b03808516939216917f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e091a35f80546001600160a01b0319166001600160a01b0392909216919091179055565b5f6020828403121561026b575f5ffd5b5035919050565b5f60208284031215610282575f5ffd5b81356001600160a01b0381168114610298575f5ffd5b939250505056fea264697066735822122087621006e4c2ee1d1a2ccd607eda556def92bd3c7003ca49d386c8a6fc34b26a64736f6c63430008220033",
+  "deployedBytecode": "0x608060405234801561000f575f5ffd5b5060043610610055575f3560e01c806303df179c1461005957806306661abd1461006e5780638da5cb5b1461008a578063d09de08a146100b4578063f2fde38b146100bc575b5f5ffd5b61006c61006736600461025b565b6100cf565b005b61007760015481565b6040519081526020015b60405180910390f35b5f5461009c906001600160a01b031681565b6040516001600160a01b039091168152602001610081565b61006c610142565b61006c6100ca366004610272565b6101af565b5f546001600160a01b031633146101005760405163245aecd360e01b81523360048201526024015b60405180910390fd5b6001805482019081905560405190815233907f38ac789ed44572701765277c4d0970f2db1c1a571ed39e84358095ae4eaa54209060200160405180910390a250565b5f546001600160a01b0316331461016e5760405163245aecd360e01b81523360048201526024016100f7565b6001805481019081905560405190815233907f38ac789ed44572701765277c4d0970f2db1c1a571ed39e84358095ae4eaa54209060200160405180910390a2565b5f546001600160a01b031633146101db5760405163245aecd360e01b81523360048201526024016100f7565b6001600160a01b0381166102025760405163d92e233d60e01b815260040160405180910390fd5b5f80546040516001600160a01b03808516939216917f8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e091a35f80546001600160a01b0319166001600160a01b0392909216919091179055565b5f6020828403121561026b575f5ffd5b5035919050565b5f60208284031215610282575f5ffd5b81356001600160a01b0381168114610298575f5ffd5b939250505056fea264697066735822122087621006e4c2ee1d1a2ccd607eda556def92bd3c7003ca49d386c8a6fc34b26a64736f6c63430008220033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

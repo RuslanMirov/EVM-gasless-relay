@@ -1,0 +1,21 @@
+{
+  "name": "gas-relay",
+  "version": "1.0.0",
+  "description": "Owner signs, executor pays gas — GasRelay + Counter",
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "test":    "npx hardhat test --config hardhat.config.js --no-compile",
+    "demo":    "npx hardhat run scripts/hardhat-demo.js --config hardhat.config.js --no-compile",
+    "build":   "npm run compile && npm run test"
+  },
+  "devDependencies": {
+    "hardhat":                                "^2.28.6",
+    "@nomicfoundation/hardhat-ethers":        "hh2",
+    "@nomicfoundation/hardhat-chai-matchers": "hh2",
+    "ethers":  "^6.16.0",
+    "chai":    "^4.5.0",
+    "mocha":   "^10.8.2",
+    "solc":    "^0.8.26",
+    "dotenv":  "^16.0.0"
+  }
+}
